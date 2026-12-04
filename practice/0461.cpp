@@ -4,10 +4,9 @@
 class Solution {
 public:
     int hammingDistance(int x, int y) {
-        // TODO: Implement this routine.
-        (void)x;
-        (void)y;
-        return {};
+        int dist = 0;
+        for (int val = x ^ y; val > 0; dist++) val &= (val - 1);
+        return dist;
     }
 };
 
