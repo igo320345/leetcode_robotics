@@ -29,8 +29,8 @@ Checked problems have a local implementation that passes the included assertions
 ## Graph optimization on landmark and measurement networks
 
 - [x] [1584 Min Cost to Connect All Points · Medium](https://leetcode.com/problems/min-cost-to-connect-all-points/) ([starter](practice/1584.cpp)) — Build a minimum-cost network between map landmarks under Manhattan distance.
-- [ ] [743 Network Delay Time · Medium](https://leetcode.com/problems/network-delay-time/) ([starter](practice/0743.cpp)) — Compute shortest travel times from one origin on a directed weighted graph.
-- [ ] [1514 Path with Maximum Probability · Medium](https://leetcode.com/problems/path-with-maximum-probability/) ([starter](practice/1514.cpp)) — Choose the most reliable observation chain under an independent-edge probability model.
+- [x] [743 Network Delay Time · Medium](https://leetcode.com/problems/network-delay-time/) ([starter](practice/0743.cpp)) — Compute shortest travel times from one origin on a directed weighted graph.
+- [x] [1514 Path with Maximum Probability · Medium](https://leetcode.com/problems/path-with-maximum-probability/) ([starter](practice/1514.cpp)) — Choose the most reliable observation chain under an independent-edge probability model.
 
 ## Scalar estimation and constrained optimization
 
