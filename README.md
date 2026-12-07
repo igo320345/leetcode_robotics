@@ -23,7 +23,7 @@ Checked problems have a local implementation that passes the included assertions
 - [x] [547 Number of Provinces · Medium](https://leetcode.com/problems/number-of-provinces/) ([starter](practice/0547.cpp)) — Treat vertices as keyframes and edges as observed links. Count disconnected map components.
 - [x] [684 Redundant Connection · Medium](https://leetcode.com/problems/redundant-connection/) ([starter](practice/0684.cpp)) — Detect when a new observation links already connected poses. In SLAM such an edge can supply a loop-closure constraint.
 - [x] [399 Evaluate Division · Medium](https://leetcode.com/problems/evaluate-division/) ([starter](practice/0399.cpp)) — Compose relative scalar measurements along a graph path. As a follow-up, explain why relative camera poses require ordered rigid-transform composition.
-- [ ] [310 Minimum Height Trees · Medium](https://leetcode.com/problems/minimum-height-trees/) ([starter](practice/0310.cpp)) — Select a central reference keyframe in a tree by minimizing the maximum hop distance.
+- [x] [310 Minimum Height Trees · Medium](https://leetcode.com/problems/minimum-height-trees/) ([starter](practice/0310.cpp)) — Select a central reference keyframe in a tree by minimizing the maximum hop distance.
 - [ ] [1192 Critical Connections in a Network · Hard](https://leetcode.com/problems/critical-connections-in-a-network/) ([starter](practice/1192.cpp)) — Find bridge edges whose loss would disconnect a keyframe map.
 
 ## Graph optimization on landmark and measurement networks
