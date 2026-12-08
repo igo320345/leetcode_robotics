@@ -14,7 +14,7 @@ Checked problems have a local implementation that passes the included assertions
 ## Feature matching, geometry, and sensor timing
 
 - [x] [461 Hamming Distance · Easy](https://leetcode.com/problems/hamming-distance/) ([starter](practice/0461.cpp)) — Compare binary feature descriptors using unsigned integers and C++20 bit operations.
-- [ ] [973 K Closest Points to Origin · Medium](https://leetcode.com/problems/k-closest-points-to-origin/) ([starter](practice/0973.cpp)) — Select nearby landmark candidates by squared distance. Practice a comparator with std::nth_element.
+- [x] [973 K Closest Points to Origin · Medium](https://leetcode.com/problems/k-closest-points-to-origin/) ([starter](practice/0973.cpp)) — Select nearby landmark candidates by squared distance. Practice a comparator with std::nth_element.
 - [ ] [149 Max Points on a Line · Hard](https://leetcode.com/problems/max-points-on-a-line/) ([starter](practice/0149.cpp)) — Count observations supporting a geometric model despite outliers. Test vertical lines and reversed point pairs.
 - [ ] [981 Time Based Key-Value Store · Medium](https://leetcode.com/problems/time-based-key-value-store/) ([starter](practice/0981.cpp)) — Find the last measurement at or before a frame timestamp using sorted per-sensor histories.
 
