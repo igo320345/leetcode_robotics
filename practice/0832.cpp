@@ -8,9 +8,16 @@ using std::vector;
 class Solution {
 public:
     vector<vector<int>> flipAndInvertImage(vector<vector<int>>& image) {
-        // TODO: Implement this routine.
-        (void)image;
-        return {};
+       int n = image.size();
+       for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n / 2; j++) {
+                int tmp = image[i][j];
+                image[i][j]  = image[i][n - j - 1] ^ 1;
+                image[i][n - j - 1] = tmp ^ 1;
+            }
+            if (n % 2) image[i][n / 2] ^= 1;
+       }
+       return image;
     }
 };
 
