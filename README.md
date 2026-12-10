@@ -40,8 +40,8 @@ Checked problems have a local implementation that passes the included assertions
 ## Occupancy grids and path planning
 
 - [x] [463 Island Perimeter · Easy](https://leetcode.com/problems/island-perimeter/) ([starter](practice/0463.cpp)) — Measure an occupancy boundary by counting exposed cell edges.
-- [ ] [542 01 Matrix · Medium](https://leetcode.com/problems/01-matrix/) ([starter](practice/0542.cpp)) — Compute a four-neighbor obstacle distance field with multi-source BFS.
-- [ ] [1091 Shortest Path in Binary Matrix · Medium](https://leetcode.com/problems/shortest-path-in-binary-matrix/) ([starter](practice/1091.cpp)) — Plan an eight-neighbor route through free cells. Test blocked endpoints and diagonal-only routes.
+- [x] [542 01 Matrix · Medium](https://leetcode.com/problems/01-matrix/) ([starter](practice/0542.cpp)) — Compute a four-neighbor obstacle distance field with multi-source BFS.
+- [x] [1091 Shortest Path in Binary Matrix · Medium](https://leetcode.com/problems/shortest-path-in-binary-matrix/) ([starter](practice/1091.cpp)) — Plan an eight-neighbor route through free cells. Test blocked endpoints and diagonal-only routes.
 - [ ] [1631 Path With Minimum Effort · Medium](https://leetcode.com/problems/path-with-minimum-effort/) ([starter](practice/1631.cpp)) — Use a priority queue to minimize the steepest height change on a terrain route.
 
 ## Robot motion and obstacle simulation

@@ -2,15 +2,45 @@
 #include <iostream>
 
 #include <vector>
+#include <queue>
 
 using std::vector;
+using std::priority_queue;
 
 class Solution {
 public:
     int minimumEffortPath(vector<vector<int>>& heights) {
-        // TODO: Implement this routine.
-        (void)heights;
-        return {};
+        int rows = heights.size();
+        int cols = heights[0].size();
+        vector<vector<int>> directions = {{-1, 0}, {0, -1}, {1, 0}, {0, 1}};
+        vector<vector<vector<int>>> adj(rows * cols);
+        vector<int> dist(rows * cols, INT_MAX);
+
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                for (auto& d : directions) {
+                    int x = i + d[0];
+                    int y = j + d[1];
+                    int e = std::abs(heights[i][j] - heights[x][y]);
+
+                    if(x >= 0 && x < rows && y >= 0 && y < cols) {
+                        adj[rows * i + j].push_back({rows * x + y, e});
+                    }
+                }
+            }
+        }
+
+        priority_queue<vector<int>, vector<vector<int>>, std::greater<vector<int>>> pq;
+        dist[0] = 0;
+        pq.push({0, 0});
+
+        while (!pq.empty()) {
+            int d = pq.top()[0];
+            int u = pq.top()[1];
+            pq.pop();
+        }
+        
+        return 0;
     }
 };
 
