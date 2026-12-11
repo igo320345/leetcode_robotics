@@ -7,9 +7,13 @@ using std::vector;
 class Solution {
 public:
     int minimizeArrayValue(vector<int>& nums) {
-        // TODO: Implement this routine.
-        (void)nums;
-        return {};
+        long long sum = 0;
+        long long result = 0;
+        for (size_t i = 0; i < nums.size(); i++) {
+            sum += nums[i];
+            result = std::max(result, (long long) std::ceil((double) sum / (double) (i + 1)));
+        }
+        return result;
     }
 };
 
