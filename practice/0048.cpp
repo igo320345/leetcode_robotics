@@ -8,8 +8,22 @@ using std::vector;
 class Solution {
 public:
     void rotate(vector<vector<int>>& matrix) {
-        // TODO: Implement this routine.
-        (void)matrix;
+        int n = matrix.size();
+           
+        for (int i = 0; i < n / 2; i++) {
+           for (int j = 0; j < n - 2 * i - 1;j++) {
+                int x = matrix[i][i + j];
+                int y = matrix[i + j][n - i - 1];
+                int z = matrix[n - i - 1][n - i - j - 1];
+                int w = matrix[n - i - j - 1][i];
+
+                matrix[i][i + j] = w;
+                matrix[i + j][n - i - 1] = x;
+                matrix[n - i - 1][n - i - j - 1] = y;
+                matrix[n - i - j - 1][i] = z;
+           }
+        }
+        return;
     }
 };
 

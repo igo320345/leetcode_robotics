@@ -6,9 +6,9 @@ Checked problems have a local implementation that passes the included assertions
 
 - [x] [661 Image Smoother · Easy](https://leetcode.com/problems/image-smoother/) ([starter](practice/0661.cpp)) — Traverse a grayscale image with nested vectors. Check that the averaging window includes only valid pixels at borders.
 - [x] [832 Flipping an Image · Easy](https://leetcode.com/problems/flipping-an-image/) ([starter](practice/0832.cpp)) — Mirror a binary mask and invert its labels.
-- [ ] [48 Rotate Image · Medium](https://leetcode.com/problems/rotate-image/) ([starter](practice/0048.cpp)) — Practice in-place coordinate transforms. Trace a single off-center pixel through a clockwise rotation.
+- [x] [48 Rotate Image · Medium](https://leetcode.com/problems/rotate-image/) ([starter](practice/0048.cpp)) — Practice in-place coordinate transforms. Trace a single off-center pixel through a clockwise rotation.
 - [x] [733 Flood Fill · Easy](https://leetcode.com/problems/flood-fill/) ([starter](practice/0733.cpp)) — Grow a connected image region with an explicit work queue. Test recoloring a region to its existing color.
-- [ ] [304 Range Sum Query 2D - Immutable · Medium](https://leetcode.com/problems/range-sum-query-2d-immutable/) ([starter](practice/0304.cpp)) — Build an integral image for repeated rectangular patch sums.
+- [x] [304 Range Sum Query 2D - Immutable · Medium](https://leetcode.com/problems/range-sum-query-2d-immutable/) ([starter](practice/0304.cpp)) — Build an integral image for repeated rectangular patch sums.
 - [x] [835 Image Overlap · Medium](https://leetcode.com/problems/image-overlap/) ([starter](practice/0835.cpp)) — Score integer translations when aligning two binary masks.
 
 ## Feature matching, geometry, and sensor timing
@@ -42,7 +42,7 @@ Checked problems have a local implementation that passes the included assertions
 - [x] [463 Island Perimeter · Easy](https://leetcode.com/problems/island-perimeter/) ([starter](practice/0463.cpp)) — Measure an occupancy boundary by counting exposed cell edges.
 - [x] [542 01 Matrix · Medium](https://leetcode.com/problems/01-matrix/) ([starter](practice/0542.cpp)) — Compute a four-neighbor obstacle distance field with multi-source BFS.
 - [x] [1091 Shortest Path in Binary Matrix · Medium](https://leetcode.com/problems/shortest-path-in-binary-matrix/) ([starter](practice/1091.cpp)) — Plan an eight-neighbor route through free cells. Test blocked endpoints and diagonal-only routes.
-- [ ] [1631 Path With Minimum Effort · Medium](https://leetcode.com/problems/path-with-minimum-effort/) ([starter](practice/1631.cpp)) — Use a priority queue to minimize the steepest height change on a terrain route.
+- [x] [1631 Path With Minimum Effort · Medium](https://leetcode.com/problems/path-with-minimum-effort/) ([starter](practice/1631.cpp)) — Use a priority queue to minimize the steepest height change on a terrain route.
 
 ## Robot motion and obstacle simulation
 

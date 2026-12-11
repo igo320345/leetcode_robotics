@@ -21,10 +21,10 @@ public:
                 for (auto& d : directions) {
                     int x = i + d[0];
                     int y = j + d[1];
-                    int e = std::abs(heights[i][j] - heights[x][y]);
-
+                    
                     if(x >= 0 && x < rows && y >= 0 && y < cols) {
-                        adj[rows * i + j].push_back({rows * x + y, e});
+                        int e = std::abs(heights[i][j] - heights[x][y]);
+                        adj[cols * i + j].push_back({cols * x + y, e});
                     }
                 }
             }
@@ -38,9 +38,18 @@ public:
             int d = pq.top()[0];
             int u = pq.top()[1];
             pq.pop();
+
+            for (const auto& edge: adj[u]) {
+                int v = edge[0];
+                int w = edge[1];
+
+                if (dist[v] > std::max(w, d)) {
+                    dist[v] = std::max(w, d);
+                    pq.push({dist[v], v});
+                }
+            }
         }
-        
-        return 0;
+        return dist[rows * cols - 1];
     }
 };
 
